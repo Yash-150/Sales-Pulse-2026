@@ -14,7 +14,8 @@ All monetary figures in the dashboard are displayed in USD.
 
 ## Dashboard Preview
 
-![Sales Pulse 2026 Dashboard](Screenshots/Sales_Pulse_Dashboard.webp)
+<img width="1919" height="958" alt="Screenshot 2026-12-31 180951" src="https://github.com/user-attachments/assets/a26a36cc-7b9e-44ff-8bc2-2ff6b79abbde" />
+
 
 *Add the dashboard screenshot to the `Screenshots` folder using the filename shown above.*
 
@@ -40,7 +41,8 @@ The dataset includes order date, region, country, sales channel, customer type, 
 
 The source worksheet contains transaction-level records with sales, customer, product, and date attributes. The preview below shows a sample of the original data structure; the complete dataset is available in the `Dataset` folder.
 
-![Sales Pulse 2026 Raw Data Preview](Screenshots/Sales_Pulse_Raw_Data_Preview.png)
+<img width="1919" height="889" alt="Screenshot 2026-12-31 184222" src="https://github.com/user-attachments/assets/0c65a0b8-4e65-4671-98ee-01da27333a5e" />
+
 
 *The image displays sample rows for illustration and does not replace the full source workbook.*
 
